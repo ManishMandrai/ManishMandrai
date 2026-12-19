@@ -73,7 +73,7 @@ Built a marketplace for buying and selling mobile apps, with an admin panel for 
 </div>
 
 ---
-
+<!-- 
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -83,9 +83,9 @@ Built a marketplace for buying and selling mobile apps, with an admin panel for 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManishMandrai&theme=tokyonight&hide_border=true" />
 
-</div>
+</div> -->
 
----
+<!-- --- -->
 
 ## 🤝 Let's Connect
 
